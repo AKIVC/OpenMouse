@@ -3,7 +3,7 @@ title: "OpenMouse"
 github: "https://github.com/AKIVC/OpenMouse"
 description: "OpenMouse is an open source functional gaming mouse designed to be comfortable, responsive, and easy to modify. The main mouse is built around an NRF52840 SoC and a PAW3395DM optical sensor. A dedicated USB receiver dongle will be built around a second NRF52840 SoC allowing me to create my own 2.4Ghz wireless protocol. In addition to the electronics I will design both PCBs, a 3D printable case, and all the firmware for both the mouse and receiver. This project interests me because I believe it would give me a serious challenge but not one that I can't overcome, and also I think it will be very enjoyable/informative."
 created_at: "2026-11-11"
-total_time: "6h 48m"
+total_time: "8h 18m"
 ---
 
 # November 12, 2026: Project Start/Basic progress
@@ -62,3 +62,12 @@ Timelapse: <https://lapse.hackclub.com/timelapse/yRqlMV4U_MYT>
 Timelapse: <https://lapse.hackclub.com/timelapse/-JKXgqcgVCvn>
 
 **Total time spent: 1h 42m**
+
+# December 22, 2026: Finished routing the Battery Management System
+<!-- fabricate:entry 7472 -->
+
+I'm finally back to work on my mouse, during this session I continued my routing of the PCB. I routed the main charging lines along with all the traces for the Battery Management System (BMS) and some of the main power lines for the PAW3395 sensor.
+
+Timelapse: <https://lapse.hackclub.com/timelapse/-9Jktc7sUwLF>
+
+**Total time spent: 1h 30m**
